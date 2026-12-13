@@ -8,9 +8,6 @@
 ## Table of Contents
 - [Core Architecture](#core-architecture)
 - [Protocol Mechanics (How PoI Works)](#protocol-mechanics-how-poi-works)
-- [Key Properties & Threat Model]
-- [Repository Structure]
-- [Integration & SDK]
 - [Citation](#citation)
 - [License](#license)
 
@@ -47,7 +44,7 @@
 │       S = Execute(D, S₀)    │
 └─────────────────────────────┘
 ```
-![Anathomy of Delta(d)](diagrams/anatomy-of-delta.png)
+![Anatomy of Delta(d)](diagrams/anatomy-of-delta.png)
 
 ### Key Architectural Pillars
 

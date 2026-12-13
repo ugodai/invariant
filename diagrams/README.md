@@ -1,1 +1,1 @@
-![Anathomy of Delta(d)](anatomy-of-delta.png)
+![Anatomy of Delta(d)](anatomy-of-delta.png)
